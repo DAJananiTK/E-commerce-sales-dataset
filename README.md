@@ -1,5 +1,11 @@
 # E-Commerce Store Data Analysis
 
+
+## Dashboard
+
+![E-Commerce Dashboard](dashboard.png)
+
+
 ## Overview
 This project analyzes an e-commerce retail dataset containing customer, product, store, and sales transaction data across multiple U.S. regions.
 The goal is to understand sales performance, customer behavior, product demand, and store efficiency using Excel-based analysis.
@@ -29,9 +35,7 @@ The dataset includes the following tables:
 - Pivot Tables
 - Excel Charts & Dashboards
 
-## Dashboard
 
-![E-Commerce Dashboard](dashboard.png)
 
 ## Data Cleaning
 
